@@ -1,0 +1,47 @@
+{
+  "title": "WNBA Basketball Game",
+  "categories": ["Gameplay engineering", "Live event"],
+  "featured": true,
+  "order": 1,
+  "summary": "A two-player shooting game that synchronized physical hoops, an LED arena, and real-time Unreal Engine gameplay.",
+  "lead": "Two players competed on a physical court while Unreal Engine kept the LED wall, floor, scoreboard, and presentation in sync.",
+  "cover": "basketball-demo.webp",
+  "facts": [
+    { "label": "Role", "value": "Lead Unreal Engine developer" },
+    { "label": "Studio", "value": "Wunder Beast" },
+    { "label": "Event", "value": "WNBA · August 2025" }
+  ],
+  "heroMedia": {
+    "file": "basketball-demo.mp4",
+    "poster": "basketball-demo.webp",
+    "alt": "Players shoot at physical hoops in front of a large blue LED arena.",
+    "caption": "The live installation at the New York Liberty vs. Las Vegas Aces event."
+  },
+  "sections": [
+    {
+      "title": "The installation",
+      "paragraphs": [
+        "Players shot at physical hoops mounted to a large LED wall and moved across scoring zones on an LED floor. Their position determined the value of each basket. A’ja Wilson and Sabrina Ionescu appeared as holographic coaches for the two teams.",
+        "The wall and floor ran as separate Unreal builds. A remote WebSocket server coordinated match starts, state changes, and shared presentation cues so the gameplay, UI, and event timing stayed in sync."
+      ]
+    },
+    {
+      "title": "Match controller",
+      "paragraphs": [
+        "A game controller Blueprint coordinated the four match phases and handed control between Level Sequences and the live gameplay HUD."
+      ],
+      "steps": [
+        { "title": "Idle", "text": "An AT&T overlay and drone-led hologram clips kept the arena active between rounds. The controller could interrupt a clip on a server start command, then wait for the drone exit animation before advancing." },
+        { "title": "Intro", "text": "A coaching clip set up the match. The drone’s exit triggered a three-second countdown, a crowd reaction, and the scoreboard and timer animation." },
+        { "title": "Gameplay", "text": "Players had 45 seconds to shoot from four zones worth two to four points. Baskets updated the score and triggered hoop effects, crowd reactions, and coach clips. Coaching clips also filled longer stretches without a basket." },
+        { "title": "Outro", "text": "The HUD cleared to make room for the final score. Fireworks and a crowd reaction highlighted the winner or celebrated both sides in a tie, then the controller returned to idle." }
+      ]
+    }
+  ],
+  "gallery": [
+    { "file": "basketball-cover.webp", "alt": "A blue digital arena displays a holographic coach in front of the crowd.", "caption": "The arena and holographic coach." },
+    { "file": "basketball-intro.mp4", "poster": "basketball-intro.webp", "alt": "The game introduction and countdown.", "caption": "The match intro and countdown." },
+    { "file": "basketball-gameplay.mp4", "poster": "basketball-gameplay.webp", "alt": "The arena scoreboard and coaching clips during gameplay.", "caption": "Scoring, the match HUD, and coaching cues." },
+    { "file": "basketball-outro.mp4", "poster": "basketball-outro.webp", "alt": "Fireworks and the final score in the arena.", "caption": "The end-of-match presentation." }
+  ]
+}

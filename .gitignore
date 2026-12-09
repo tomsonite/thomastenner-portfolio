@@ -1,0 +1,5 @@
+/dist/
+/.env
+/.env.*
+/tmp/
+/node_modules/

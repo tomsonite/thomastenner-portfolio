@@ -1,0 +1,44 @@
+{
+  "title": "Path Texture Generator",
+  "categories": ["Editor tooling", "Unreal Engine plugin"],
+  "featured": true,
+  "order": 2,
+  "summary": "A free Unreal Engine plugin that bakes open or closed splines into texture assets and previews them in the level.",
+  "lead": "Turn a spline in your level into a reusable texture asset, then preview and style it inside the editor.",
+  "cover": "path-cover.webp",
+  "facts": [
+    { "label": "Engine", "value": "Unreal Engine 5.2–5.8" },
+    { "label": "Platform", "value": "Windows" },
+    { "label": "Availability", "value": "Free on Fab" }
+  ],
+  "heroMedia": {
+    "file": "path-cover.webp",
+    "alt": "A spline with control points above the resulting cyan path texture.",
+    "caption": "An Unreal Engine spline and the rasterized path it produces."
+  },
+  "sections": [
+    {
+      "title": "Technical breakdown",
+      "paragraphs": [
+        "In the original Spline to Texture Tool, I drew each spline segment to a render target separately. I moved the workflow to C++, sampled the spline in the target plane’s UV space, and packed those points into a data texture so the material could draw the path in one pass.",
+        "The restructured Path Texture Generator provides an editor workflow for open and closed splines. Width, feathering, and resolution control the generated asset. Color, glow, and opacity can be adjusted per path on the preview."
+      ]
+    }
+  ],
+  "gallery": [
+    { "file": "path-demo-a.webp", "alt": "A closed cyan route beside the Path Texture Generator settings panel.", "caption": "Closed spline and editor controls." },
+    { "file": "path-demo-b.webp", "alt": "A closed cyan path and an open pink path on separate preview planes.", "caption": "Open and closed paths with independent styling." }
+  ],
+  "plugin": {
+    "fabUrl": "https://www.fab.com/listings/15b644d3-f72a-4630-b7f5-2d33505b4dd5",
+    "quickStart": [
+      { "title": "Open the editor tool", "text": "Add the plugin from Fab to a supported Windows Unreal Engine installation and enable it for the project. Open Tools → Path Texture Generator in the Unreal Editor." },
+      { "title": "Set up the path", "text": "Add or select a spline and preview plane. Set the path width, edge feathering, and texture resolution." },
+      { "title": "Generate and style", "text": "Select Generate Path Texture. The tool saves the texture to the project and applies it to the plane. Set the path’s color, glow, and opacity in the preview." }
+    ],
+    "changelog": [
+      { "title": "Path Texture Generator release", "text": "Reworked the earlier Spline to Texture Tool into Path Texture Generator. The Fab release supports open and closed splines, saved texture assets, plane previews, and per-path styling." }
+    ],
+    "support": "Include your Unreal Engine version, your plugin version, what you tried, and any relevant screenshots or output log messages."
+  }
+}

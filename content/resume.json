@@ -1,0 +1,19 @@
+{
+  "name": "Thomas Tenner",
+  "role": "Unreal Engine Developer · Gameplay Engineer",
+  "location": "Los Angeles, CA",
+  "email": "info@thomastenner.net",
+  "phone": "+1 (747) 250-2251",
+  "linkedin": "https://www.linkedin.com/in/thomas-tenner-623471161",
+  "intro": "Unreal Engine developer with over four years of experience building gameplay, editor tools, UI, and immersive experiences for multiplayer, VR, and live events.",
+  "technologies": ["Unreal Engine 5", "C++", "Blueprints", "UMG", "Gameplay Ability System", "VR", "Multiplayer"],
+  "experience": [
+    { "employer": "Metatron", "dates": "Apr 2026 – Present", "location": "Los Angeles, CA", "role": "Unreal Engine Developer", "description": "Gameplay engineering for Metatron’s upcoming battle royale shooter." },
+    { "employer": "Lumen & Forge", "dates": "Oct 2025 – Mar 2026", "location": "Los Angeles, CA", "role": "Unreal Engine Developer", "description": "Led development of a 2D pixel-art game for Caterpillar at CONEXPO 2026, building systems to assemble custom construction fleets. Engineered the UI and interaction systems for a Formula 1 race car customization game at the 2025 Las Vegas Grand Prix." },
+    { "employer": "Alchemysts", "dates": "Aug 2025 – Sep 2025", "location": "Los Angeles, CA", "role": "Unreal Engine Developer", "description": "Built navigation, camera controls, walkable office spaces, and guided routes for Weisshorn Realty’s Shoquba architectural visualization. Integrated animated UI and optimized the scene for real-time interaction." },
+    { "employer": "Wunder Beast", "dates": "Jun 2025 – Jul 2025", "location": "Los Angeles, CA", "role": "Unreal Engine Developer", "description": "Led development of an AT&T and WNBA basketball experience across large LED wall and floor displays. Built gameplay and UI, optimized real-time performance, and developed a remote-control pipeline using an OSC-based WebSocket server." },
+    { "employer": "Spatial Harmonic", "dates": "Dec 2023 – Nov 2024", "location": "Encino, CA", "role": "Unreal Engine Developer", "description": "Owned engineering for a VR rhythm game, using headset tracking and body movement to let players compose music. Integrated player-generated audio with responsive visual effects." },
+    { "employer": "Bureau of Story Art", "dates": "Oct 2023 – Nov 2023", "location": "Hollywood, CA", "role": "Unreal Engine Developer", "description": "Developed VR interaction systems, including a DJ booth that synchronized player-generated music in real time. Worked across disciplines to integrate features into the existing framework." },
+    { "employer": "Netvrk", "dates": "Oct 2021 – Nov 2022", "location": "Los Angeles, CA", "role": "Unreal Engine Developer", "description": "Built player logic, enemy navigation, and trap mechanics for Mine Runner. Developed a modular UI framework and used Unreal’s Gameplay Ability System for gameplay effects and a replicated damage system." }
+  ]
+}
