@@ -128,14 +128,16 @@ export function caseStudy(project) {
     const paragraphs = item.paragraphs.map((text) => `<p>${escape(text)}</p>`).join("\n          ");
     return section(item.title, paragraphs + (item.steps ? steps(item.steps) : ""));
   }).join("\n");
+  const hasChangelog = Boolean(plugin?.changelog?.length);
+  const changelogLink = hasChangelog ? '<a class="button" href="#changelog">Changelog</a>' : "";
   const pluginActions = plugin
-    ? `\n      <div class="actions"><a class="button button-primary" href="${escape(plugin.fabUrl)}">View on Fab</a><a class="button" href="#documentation">Documentation</a><a class="button" href="#changelog">Changelog</a><a class="button" href="#support">Support</a></div>`
+    ? `\n      <div class="actions"><a class="button button-primary" href="${escape(plugin.fabUrl)}">View on Fab</a><a class="button" href="#documentation">Documentation</a>${changelogLink}<a class="button" href="#support">Support</a></div>`
     : "";
   const details = plugin ? [
     section("Quick start", steps(plugin.quickStart), "documentation"),
-    section("Changelog", steps(plugin.changelog) + `<a class="text-link" href="${escape(plugin.fabUrl)}">Check Fab for release details</a>`, "changelog"),
+    hasChangelog ? section("Changelog", steps(plugin.changelog) + `<a class="text-link" href="${escape(plugin.fabUrl)}">Check Fab for release details</a>`, "changelog") : "",
     section("Plugin support", `<p>${escape(plugin.support)}</p><p><a class="text-link" href="../contact/">Contact Thomas</a></p>`, "support"),
-  ].join("\n") : "";
+  ].filter(Boolean).join("\n") : "";
   const gallerySection = gallery.length ? `    <section class="section">
       <div class="shell">
         <div class="section-title"><h2>Project media</h2></div>

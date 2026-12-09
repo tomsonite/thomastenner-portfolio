@@ -36,9 +36,6 @@
       { "title": "Set up the path", "text": "Add or select a spline and preview plane. Set the path width, edge feathering, and texture resolution." },
       { "title": "Generate and style", "text": "Select Generate Path Texture. The tool saves the texture to the project and applies it to the plane. Set the path’s color, glow, and opacity in the preview." }
     ],
-    "changelog": [
-      { "title": "Path Texture Generator release", "text": "Reworked the earlier Spline to Texture Tool into Path Texture Generator. The Fab release supports open and closed splines, saved texture assets, plane previews, and per-path styling." }
-    ],
     "support": "Include your Unreal Engine version, your plugin version, what you tried, and any relevant screenshots or output log messages."
   }
 }

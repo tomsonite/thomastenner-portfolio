@@ -16,7 +16,7 @@ Open [the local site](http://localhost:8000/). The build recreates `dist/`, whic
 ## Updating projects and the résumé
 
 - Each project is one JSON file in `content/projects/`. The filename supplies the URL slug. Set `featured` for homepage placement and `order` for display order. Categories automatically populate the gallery filter. Add or remove projects by adding or removing their files.
-- Use the existing records as examples. The `plugin` object adds the Fab link, quick start, changelog, and support sections. A media item needs a local filename, alt text, and caption. Use MP4 videos with a local poster image. Keep files in `assets/`.
+- Use the existing records as examples. The `plugin` object adds the Fab link, quick start, and support sections. A nonempty `changelog` adds a section and navigation link. A media item needs a local filename, alt text, and caption. Use MP4 videos with a local poster image. Keep files in `assets/`.
 - Update work history in `content/resume.json`. Rebuild, open the résumé page, and print to PDF with browser headers and footers disabled. Save the result as `assets/thomas-tenner-resume.pdf` and rebuild.
 - Page markup is in `templates/home.html` and `scripts/templates.mjs`. Styles and browser interactions are in `assets/site.css` and `assets/site.js`.
 - The project format can become a Decap CMS folder collection with `extension: json` and `format: json`. The static public pages can coexist with a future Supabase-backed feature or separate application.

@@ -4,7 +4,7 @@
 
 - Maintain a professional game development portfolio for Thomas Tenner with a modern game studio aesthetic and responsive desktop and mobile layouts.
 - Preserve the filterable project gallery, standalone project showcases, project screenshots and videos, technical breakdowns, experience timeline, downloadable résumé, and contact page.
-- Give published Unreal Engine plugins dedicated pages with documentation, changelogs, support information, and Fab listing links. Treat Path Texture Generator as the current plugin. Preserve the old Spline to Texture route as a redirect.
+- Give published Unreal Engine plugins dedicated pages with documentation, support information, and Fab listing links. Show changelogs when supplied for a project. Keep the Path Texture Generator page free of changelog entries, and preserve the old Spline to Texture route as a redirect.
 - Use verified project details and media from Thomas. Keep compatibility claims and changelog entries grounded in release information.
 
 ## Architecture and hosting
